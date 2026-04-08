@@ -1,0 +1,13 @@
+{
+  "name": "xyy-marketplace",
+  "owner": {
+    "name": "xyyandxyy"
+  },
+  "plugins": [
+    {
+      "name": "xyy",
+      "source": ".",
+      "description": "A tiny plugin that makes the model tell a joke."
+    }
+  ]
+}
