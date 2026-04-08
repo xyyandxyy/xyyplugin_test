@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "xyy",
-      "source": ".",
+      "source": "./plugins/xyy",
       "description": "A tiny plugin that makes the model tell a joke."
     }
   ]
